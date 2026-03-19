@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Mi Tienda</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <!-- Mis estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Jumbotron con titulo del proyecto -->
+    <div class="jumbotron text-center">
+        <h1 class="display-4">TechStore</h1>
+        <p class="lead">Tu tienda de tecnologia de confianza</p>
+        <hr class="my-4" style="border-color: rgba(255,255,255,0.2)">
+        <p>Encontra los mejores productos electronicos al mejor precio</p>
+        <a class="btn btn-primary btn-lg" href="#">Ver productos</a>
+    </div>
+
+    <!-- Container con 3 parrafos de caracteristicas -->
+    <div class="container mt-4">
+        <h2 class="mb-4">Sobre Nosotros</h2>
+
+        <p><strong>Calidad garantizada:</strong> Todos nuestros productos son originales y cuentan con garantia del fabricante. Trabajamos solo con marcas reconocidas en el mercado para asegurarnos que cada compra sea satisfactoria para nuestros clientes.</p>
+
+        <p><strong>Envios rapidos:</strong> Realizamos envios a todo el pais en un plazo de 24 a 72 horas habiles. Contamos con diferentes opciones de envio para adaptarnos a tus necesidades y presupuesto. Los pedidos mayores a $50.000 tienen envio gratis.</p>
+
+        <p><strong>Atencion al cliente:</strong> Nuestro equipo de atencion al cliente esta disponible de lunes a viernes de 9 a 18hs para responder todas tus consultas. Podes comunicarte por whatsapp, mail o telefono. Queremos que tu experiencia de compra sea la mejor posible.</p>
+    </div>
+
+    <!-- Separador -->
+    <hr class="mt-4">
+
+    <!-- Container con lista de productos usando grillas flex -->
+    <div class="container mt-4">
+        <h2 class="mb-4">Nuestros Productos</h2>
+
+        <div class="row d-flex flex-wrap">
+
+            <!-- Producto 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="producto-card">
+                    <h4>Notebook HP 15</h4>
+                    <p>Procesador Intel Core i5, 8GB RAM, 256GB SSD. Ideal para trabajo y estudio. Sistema operativo Windows 11 incluido.</p>
+                    <p><strong>Precio: $350.000</strong></p>
+                    <a href="#" class="btn btn-sm">Ver mas</a>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="producto-card">
+                    <h4>Mouse Logitech M185</h4>
+                    <p>Mouse inalambrico con receptor USB. Bateria de larga duracion hasta 12 meses. Compatible con Windows, Mac y Linux.</p>
+                    <p><strong>Precio: $15.000</strong></p>
+                    <a href="#" class="btn btn-sm">Ver mas</a>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="producto-card">
+                    <h4>Teclado Mecanico Redragon</h4>
+                    <p>Teclado mecanico RGB con switches blue. Ideal para gaming y programacion. Layout en español disponible.</p>
+                    <p><strong>Precio: $45.000</strong></p>
+                    <a href="#" class="btn btn-sm">Ver mas</a>
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="producto-card">
+                    <h4>Monitor Samsung 24"</h4>
+                    <p>Monitor Full HD 1080p, panel IPS, 75Hz. Incluye cable HDMI y soporte VESA. Ideal para diseño y entretenimiento.</p>
+                    <p><strong>Precio: $180.000</strong></p>
+                    <a href="#" class="btn btn-sm">Ver mas</a>
+                </div>
+            </div>
+
+            <!-- Producto 5 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="producto-card">
+                    <h4>Auriculares Sony WH-1000</h4>
+                    <p>Auriculares bluetooth con cancelacion de ruido activa. Hasta 30 horas de bateria. Sonido de alta calidad.</p>
+                    <p><strong>Precio: $95.000</strong></p>
+                    <a href="#" class="btn btn-sm">Ver mas</a>
+                </div>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="producto-card">
+                    <h4>Webcam Logitech C920</h4>
+                    <p>Camara web Full HD 1080p. Ideal para videollamadas y streaming. Incluye microfono estereo integrado y soporte flexible.</p>
+                    <p><strong>Precio: $55.000</strong></p>
+                    <a href="#" class="btn btn-sm">Ver mas</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+
+                <!-- Izquierda: Info comercial -->
+                <div class="col-12 col-md-4 text-left">
+                    <h5>TechStore</h5>
+                    <address>
+                        <strong>Direccion:</strong><br>
+                        Av. Corrientes 1234, Piso 3<br>
+                        Buenos Aires, Argentina<br>
+                        <br>
+                        <strong>Tel:</strong> (011) 4567-8910<br>
+                        <strong>Email:</strong> contacto@techstore.com
+                    </address>
+                </div>
+
+                <!-- Centro: Links utiles -->
+                <div class="col-12 col-md-4 text-center">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Inicio</a></li>
+                        <li><a href="#">Productos</a></li>
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">Preguntas frecuentes</a></li>
+                        <li><a href="#">Politica de devoluciones</a></li>
+                    </ul>
+                </div>
+
+                <!-- Derecha: Redes sociales -->
+                <div class="col-12 col-md-4 text-right">
+                    <h5>Seguinos</h5>
+                    <div class="redes">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                    <br>
+                    <p style="font-size: 13px;">Horario de atencion:<br>Lun a Vie: 9:00 - 18:00hs<br>Sabados: 9:00 - 13:00hs</p>
+                    <p style="font-size: 12px; margin-top: 10px;">© 2024 TechStore. Todos los derechos reservados.</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="node_modules/jquery/dist/jquery.slim.min.js"></script>
+    <!-- Popper.js -->
+    <script src="node_modules/popper.js/dist/umd/popper.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>
